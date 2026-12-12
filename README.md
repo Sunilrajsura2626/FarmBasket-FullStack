@@ -239,4 +239,9 @@ The main objective of FarmBasket is to provide a digital marketplace that connec
 **Backend:** Java Spring Boot
 
 **Database:** MySQL
+
+
+📄 License
+
+This project is developed for educational and learning purposes.
  
