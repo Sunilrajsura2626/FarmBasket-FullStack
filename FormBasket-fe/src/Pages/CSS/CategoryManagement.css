@@ -1,0 +1,212 @@
+.category-management {
+    min-height: 80vh;
+    padding: 40px 5%;
+    background: #f5f8f3;
+}
+
+.category-management-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.category-management-heading h1 {
+    color: #245c35;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.category-management-heading p {
+    color: #666;
+}
+
+.add-category-btn {
+    background: #287a43;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.add-category-btn:hover {
+    background: #1d6033;
+}
+
+.category-management-container {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.category-management-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.category-management-top h2 {
+    color: #245c35;
+}
+
+.category-management-top span {
+    background: #e5f3e8;
+    color: #245c35;
+    padding: 9px 15px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.category-table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.category-table {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+}
+
+.category-table th,
+.category-table td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.category-table th {
+    background: #245c35;
+    color: white;
+}
+
+.category-table tbody tr:hover {
+    background: #f5faf5;
+}
+
+.category-image {
+    width: 65px;
+    height: 55px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.category-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.category-actions button {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+.category-edit-btn {
+    background: #2878c7;
+}
+
+.category-delete-btn {
+    background: #dc3545;
+}
+
+.category-message {
+    text-align: center;
+    padding: 25px;
+    color: #666;
+}
+
+/* Add and Edit Form */
+
+.category-edit-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 15px;
+}
+
+.category-edit-form {
+    width: 430px;
+    max-width: 100%;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.category-edit-form h2 {
+    color: #245c35;
+    margin-bottom: 20px;
+}
+
+.category-edit-form label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: 600;
+}
+
+.category-edit-form input,
+.category-edit-form textarea {
+    width: 100%;
+    padding: 11px;
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.category-edit-form textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.category-form-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.category-form-buttons button {
+    flex: 1;
+    padding: 11px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.category-save-btn {
+    background: #287a43;
+}
+
+.category-cancel-btn {
+    background: #777;
+}
+
+@media (max-width: 600px) {
+
+    .category-management {
+        padding: 25px 4%;
+    }
+
+    .category-management-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .category-management-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+}

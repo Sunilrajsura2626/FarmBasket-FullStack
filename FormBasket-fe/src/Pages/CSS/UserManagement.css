@@ -1,0 +1,124 @@
+.user-management {
+    padding: 35px;
+    min-height: 80vh;
+    background: #f5f7f2;
+}
+
+.user-management h1 {
+    color: #245c38;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.user-management > p {
+    color: #666;
+    margin-bottom: 30px;
+}
+
+.user-table-container {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.user-management table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+.user-management th,
+.user-management td {
+    padding: 16px;
+    text-align: left;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.user-management th {
+    background: #245c38;
+    color: white;
+    font-size: 15px;
+}
+
+.user-management td {
+    color: #444;
+    font-size: 14px;
+}
+
+.user-management tbody tr:hover {
+    background: #f1f8f2;
+}
+
+.user-management button {
+    padding: 9px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin: 3px;
+    font-weight: 600;
+}
+
+.user-management button:hover {
+    opacity: 0.85;
+}
+
+.user-management td button:first-child {
+    background: #2878c7;
+    color: white;
+}
+
+.user-management td button:last-child {
+    background: #dc3545;
+    color: white;
+}
+
+.user-management form {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.user-management form h2 {
+    color: #245c38;
+    margin-bottom: 18px;
+}
+
+.user-management form input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.user-management form input:focus {
+    border-color: #287a45;
+}
+
+.user-management form button[type="submit"] {
+    background: #287a45;
+    color: white;
+}
+
+.user-management form button[type="button"] {
+    background: #777;
+    color: white;
+}
+
+@media (max-width: 768px) {
+
+    .user-management {
+        padding: 18px;
+    }
+
+    .user-management h1 {
+        font-size: 24px;
+    }
+
+}

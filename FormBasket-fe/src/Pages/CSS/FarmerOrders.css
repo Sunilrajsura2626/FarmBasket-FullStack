@@ -1,0 +1,124 @@
+.farmer-orders-container {
+    min-height: 80vh;
+    padding: 40px;
+    background: #f8fff8;
+}
+
+.farmer-orders-container h1 {
+    text-align: center;
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+
+.farmer-orders-subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 35px;
+}
+
+.farmer-orders-list {
+    max-width: 850px;
+    margin: auto;
+}
+
+.farmer-order-card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.farmer-order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.farmer-order-header h2 {
+    color: #2e7d32;
+}
+
+.farmer-order-status {
+    padding: 8px 15px;
+    background: #e8f5e9;
+    color: #2e7d32;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.farmer-order-details h3 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.farmer-order-details p {
+    margin: 12px 0;
+    color: #555;
+}
+
+.farmer-order-update {
+    margin-top: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.farmer-order-update label {
+    font-weight: bold;
+    color: #2e7d32;
+}
+
+.farmer-order-update select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.farmer-orders-back {
+    display: block;
+    margin: 30px auto;
+    padding: 12px 25px;
+    background: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.farmer-orders-back:hover {
+    background: #1b5e20;
+}
+
+.no-farmer-orders,
+.farmer-orders-message {
+    text-align: center;
+    margin-top: 60px;
+    color: #2e7d32;
+}
+
+.farmer-orders-error {
+    text-align: center;
+    color: red;
+}
+
+@media (max-width: 600px) {
+
+    .farmer-orders-container {
+        padding: 20px;
+    }
+
+    .farmer-order-card {
+        padding: 15px;
+    }
+
+    .farmer-order-header {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+}

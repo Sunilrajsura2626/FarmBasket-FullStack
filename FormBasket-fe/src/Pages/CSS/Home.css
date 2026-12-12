@@ -1,0 +1,77 @@
+.hero{
+    min-height: 450px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+    background: linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ),
+    url("https://images.unsplash.com/photo-1500382017468-9049fed747ef");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content{
+    max-width: 600px;
+    color: white;
+}
+
+.hero-content h1{
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero-content p{
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.hero-content button{
+    background-color: #176b3a;
+    color: white;
+    border: none;
+    padding: 13px 28px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.hero-content button:hover{
+    background-color: #10532c;
+}
+
+.home-categories,
+.home-products{
+    padding: 60px 6%;
+    text-align: center;
+}
+
+.home-categories h2,
+.home-products h2{
+    color: #176b3a;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.category-container,
+.product-container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+@media(max-width: 768px){
+
+    .hero-content h1{
+        font-size: 32px;
+    }
+
+    .hero-content p{
+        font-size: 16px;
+    }
+
+}

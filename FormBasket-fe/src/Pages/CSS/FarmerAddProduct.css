@@ -1,0 +1,197 @@
+.farmer-add-product {
+  min-height: 80vh;
+  padding: 40px 20px;
+  background: #f5f9f3;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.add-product-box {
+  width: 100%;
+  max-width: 550px;
+  background: white;
+  padding: 35px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.add-product-box h1 {
+  text-align: center;
+  color: #245c35;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.add-product-box > p {
+  text-align: center;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.add-product-box .input-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.add-product-box .input-group label {
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.add-product-box .input-group input,
+.add-product-box .input-group textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+.add-product-box .input-group textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.add-product-box .input-group input:focus,
+.add-product-box .input-group textarea:focus {
+  border-color: #2e7d32;
+}
+
+.add-product-box form button {
+  width: 100%;
+  padding: 13px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.add-product-box form button:hover {
+  background: #1b5e20;
+}
+
+.add-product-box .error-message {
+  color: red;
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.add-product-box .back-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  background: #eeeeee;
+  color: #333;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.add-product-box .back-btn:hover {
+  background: #dddddd;
+}
+
+@media (max-width: 480px) {
+  .add-product-box {
+    padding: 25px 18px;
+  }
+
+  .add-product-box h1 {
+    font-size: 24px;
+  }
+}
+
+/* Product Image Preview */
+
+.image-preview {
+  width: 100%;
+  margin-top: 15px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.image-preview img {
+  width: 200px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #2e7d32;
+}
+
+/* Image Upload Input */
+
+.add-product-box .input-group input[type="file"] {
+  padding: 10px;
+  background: #f5f9f3;
+  cursor: pointer;
+}
+
+/* Disabled Button */
+
+.add-product-box form button:disabled {
+  background: #999;
+  cursor: not-allowed;
+}
+
+/* Dropdown Styling */
+
+.add-product-box .input-group select {
+
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    outline: none;
+    font-size: 15px;
+    font-family: inherit;
+    background: white;
+    cursor: pointer;
+
+}
+
+.add-product-box .input-group select:focus {
+
+    border-color: #2e7d32;
+
+}
+
+
+/* Image URL Input */
+
+.add-product-box .input-group input[type="url"] {
+
+    width: 100%;
+    box-sizing: border-box;
+
+}
+
+
+/* Image Preview */
+
+.image-preview img {
+
+    max-width: 100%;
+    height: 180px;
+    object-fit: contain;
+    background: #f5f9f3;
+
+}
+
+
+/* Image Information */
+
+.add-product-box .input-group small {
+
+    margin-top: 8px;
+    color: #666;
+    font-size: 12px;
+
+}

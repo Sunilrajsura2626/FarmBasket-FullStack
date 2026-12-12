@@ -1,0 +1,118 @@
+.my-orders-container {
+    min-height: 80vh;
+    padding: 40px;
+    background: #f8fff8;
+}
+
+.my-orders-container h1 {
+    text-align: center;
+    color: #2e7d32;
+    margin-bottom: 35px;
+}
+
+.orders-list {
+    max-width: 850px;
+    margin: auto;
+}
+
+.order-card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+
+.order-header h3 {
+    color: #2e7d32;
+}
+
+.order-status {
+    padding: 7px 15px;
+    border-radius: 20px;
+    background: #e8f5e9;
+    color: #2e7d32;
+    font-weight: bold;
+}
+
+.order-details p {
+    margin: 12px 0;
+    color: #555;
+}
+
+.order-details strong {
+    color: #333;
+}
+
+.orders-message,
+.no-orders {
+    text-align: center;
+    margin-top: 80px;
+    color: #2e7d32;
+}
+
+.orders-error {
+    text-align: center;
+    color: red;
+    margin: 20px;
+}
+
+@media (max-width: 600px) {
+
+    .my-orders-container {
+        padding: 20px;
+    }
+
+    .order-card {
+        padding: 15px;
+    }
+
+    .order-header {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+}
+
+/* Cancel Order Section */
+
+.cancel-order-section {
+    margin-top: 20px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.cancel-order-btn {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 11px 22px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cancel-order-btn:hover {
+    background-color: #b02a37;
+}
+
+.cancel-order-btn:disabled {
+    background-color: #999;
+    cursor: not-allowed;
+}
+
+.cancelled-message {
+    color: #dc3545;
+    margin: 15px 0;
+}

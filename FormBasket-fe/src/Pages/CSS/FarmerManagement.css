@@ -1,0 +1,186 @@
+.farmer-management {
+    min-height: 80vh;
+    padding: 40px 6%;
+    background: #f5f8f3;
+}
+
+.farmer-management-heading {
+    margin-bottom: 30px;
+}
+
+.farmer-management-heading h1 {
+    color: #245c35;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.farmer-management-heading p {
+    color: #666;
+}
+
+.farmer-management-container {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.farmer-management-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.farmer-management-top h2 {
+    color: #245c35;
+}
+
+.farmer-management-top span {
+    background: #e5f3e8;
+    color: #245c35;
+    padding: 9px 15px;
+    border-radius: 20px;
+    font-weight: 600;
+}
+
+.farmer-table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.farmer-table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+}
+
+.farmer-table th,
+.farmer-table td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.farmer-table th {
+    background: #245c35;
+    color: white;
+}
+
+.farmer-table tbody tr:hover {
+    background: #f5faf5;
+}
+
+.farmer-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.farmer-actions button {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+.farmer-edit-btn {
+    background: #2878c7;
+}
+
+.farmer-delete-btn {
+    background: #dc3545;
+}
+
+.farmer-message,
+.farmer-error {
+    text-align: center;
+    padding: 25px;
+}
+
+.farmer-error {
+    color: #dc3545;
+}
+
+/* Edit Form */
+
+.farmer-edit-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 15px;
+}
+
+.farmer-edit-form {
+    width: 430px;
+    max-width: 100%;
+    max-height: 90vh;
+    overflow-y: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.farmer-edit-form h2 {
+    color: #245c35;
+    margin-bottom: 20px;
+}
+
+.farmer-edit-form label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: 600;
+}
+
+.farmer-edit-form input,
+.farmer-edit-form textarea {
+    width: 100%;
+    padding: 11px;
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.farmer-edit-form textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.farmer-form-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.farmer-form-buttons button {
+    flex: 1;
+    padding: 11px;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+.farmer-save-btn {
+    background: #287a43;
+}
+
+.farmer-cancel-btn {
+    background: #777;
+}
+
+@media (max-width: 600px) {
+    .farmer-management {
+        padding: 25px 4%;
+    }
+
+    .farmer-management-top {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+}
